@@ -1,0 +1,94 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+
+main{
+    max-width: 100%;
+    padding-bottom: 20px;
+    display: flex;
+    
+
+    .hero{
+    max-width: 50%;
+   &__content{
+    h1{ margin-top: 8%;
+        font-size: 60px;
+        font-family: $title-font;
+        font-weight: 700;
+        line-height: normal;
+        color: $white-color;
+        margin-bottom: 20px;
+        max-width: 85%;
+     }
+   }
+   &__description{
+      color: $gray-color;
+      font-weight: 300;
+      font-size: 18px;
+      max-width: 80%;
+      margin-bottom: 20px;
+   }
+   &__buttons{
+    display: flex;
+    margin-bottom: 40px;
+    gap: 40px;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 600;
+    a:last-child{
+        
+        color: $white-color;
+        gap: 10px;
+        display: inline-flex;
+        align-items: center;
+        
+    }
+   }
+    
+   &__info{
+    @include reset-list();
+    display: flex;
+    width: 80%;
+    gap: 40px;
+        li{
+            width: 30%;
+            color: $white-color;
+            font-weight: 600;
+            font-size: 16px;
+            position: relative;
+            padding-left: 20px;
+            display: flex;
+            text-align: left;
+            gap: 14px;
+            }
+
+        
+    } 
+    }
+
+
+    .grid-container {
+     display: flex;
+     gap: 30px;
+    position: relative;
+    max-width: 50%;
+
+     }
+
+     .col {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      align-items: center;
+      width: 100%;
+     }
+     .col-1{
+        margin-left: 18%;
+     }
+
+     .col-3{
+        margin-top: 18%;
+     }
+
+
+}

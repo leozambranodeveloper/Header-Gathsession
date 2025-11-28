@@ -1,0 +1,32 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+nav.nav-principal{
+
+        ul{
+            @include reset-list();
+            gap: 48px;
+            position: relative;
+             a{
+               text-decoration: none;
+               color: $gray-color;
+               font-weight: 300;
+               font-size: 16px ;
+        
+                   &:hover{
+                    color: $white-color;
+                    position: relative;
+                      &::before{
+                         content: "";
+                         position: absolute;
+                         bottom: -10px;
+                         height: 2px;
+                         background-color: $pink-color ;
+                         width: 60%;
+                         
+                              }
+                  }
+             }
+            
+          }
+    }

@@ -1,0 +1,8 @@
+
+@use '../abstracts/mixins' as *;
+
+.btn {
+    @include button();
+}
+
+
